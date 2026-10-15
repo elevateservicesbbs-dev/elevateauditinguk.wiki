@@ -1,0 +1,1 @@
+The cost depends on the jurisdiction, business activity, licence, office requirements and visas. [Elevate Accounting & Auditing](https://elevateauditing.co.uk/) advertises packages starting from £2,450 (approximately AED 12,000). Request an itemised quotation to confirm what is included and whether additional registration, visa, office or renewal charges apply.
