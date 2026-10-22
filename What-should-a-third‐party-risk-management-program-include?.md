@@ -1,0 +1,1 @@
+A [third-party risk management program](https://elevateauditing.co.uk/tprm/) should define how vendors are identified, classified by risk, assessed, approved and monitored. It should also establish clear responsibilities, documentation requirements, escalation procedures and periodic reviews, proportionate to the vendor's risk and the organisation's needs.
