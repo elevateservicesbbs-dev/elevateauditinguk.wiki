@@ -1,0 +1,1 @@
+[Third-party cyber risk management](https://elevateauditing.co.uk/tprm/) identifies and reduces cybersecurity risks introduced by external providers that access company systems, networks or sensitive data. Common checks include security policies, access controls, data protection practices, incident response capabilities and ongoing monitoring of material security risks.
